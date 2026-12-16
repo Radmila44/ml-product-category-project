@@ -5,7 +5,7 @@ Projekat iz mašinskog učenja čiji je cilj automatska klasifikacija proizvoda 
 
 Struktura projekta
 
-ml-product-category-project/
+'''ml-product-category-project/
 ├── data/
 │ └── products.csv # Očišćen i standardizovan skup podataka
 ├── model/
@@ -15,7 +15,7 @@ ml-product-category-project/
 ├── src/
 │ ├── train_model.py # Skripta za treniranje i čuvanje finalnog modela
 │ └── predict_category.py # Skripta za interaktivnu predikciju u terminalu
-└── README.md # Dokumentacija projekta
+└── README.md # Dokumentacija projekta'''
 
 Pregled metodologije
 
