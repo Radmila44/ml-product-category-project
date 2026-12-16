@@ -83,7 +83,7 @@ preprocessor = ColumnTransformer(
 # Kreiranje finalnog Pipeline-a (usklađeno sa sveskom)
 pipe = Pipeline([
     ("preprocessing", preprocessor),
-    ("classifier", LinearSVC())
+    ("classifier", LinearSVC(random_state=42))
 ])
 
 # Treniranje finalnog modela na kompletnom očišćenom skupu podataka 
