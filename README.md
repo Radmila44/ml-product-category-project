@@ -8,7 +8,7 @@ Struktura projekta
 ```text
 ml-product-category-project/
 ├── data/
-│ └── products.csv # Očišćen i standardizovan skup podataka
+│ └── products.csv
 ├── model/
 │ └── product_category_model.pkl # Sačuvani finalni Linear SVC pipeline (1,71 MB)
 ├── notebook/
